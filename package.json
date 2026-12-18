@@ -28,7 +28,7 @@
   "devDependencies": {
     "ganache-cli": "^6.1.6",
     "truffle": "^4.1.13",
-    "truffle-keystore-provider": "^1.0.1",
+    "truffle-keystore-provider": "^1.0.6",
     "zeppelin-solidity": "1.8.0"
   },
   "description": ""
